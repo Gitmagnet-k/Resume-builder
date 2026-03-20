@@ -1,0 +1,74 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Resume Builder</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- jsPDF CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  </head>
+
+  <body>
+    <div class="container">
+      <!-- FORM -->
+      <div class="form">
+        <h2>Resume Builder</h2>
+
+        <input id="name" placeholder="Full Name" />
+        <input id="email" placeholder="Email" />
+
+        <textarea id="skills" placeholder="Skills"></textarea>
+        <textarea id="about" placeholder="About Yourself"></textarea>
+        <textarea id="hobbies" placeholder="Hobbies"></textarea>
+
+        <h3>Education</h3>
+        <div id="eduSection"></div>
+        <button onclick="addEdu()">+ Add Education</button>
+
+        <h3>Experience</h3>
+        <div id="expSection"></div>
+        <button onclick="addExp()">+ Add Experience</button>
+      </div>
+
+      <!-- PREVIEW -->
+      <div class="resume">
+        <div class="header">
+          <h1 id="pname"></h1>
+          <p id="pemail"></p>
+          <p id="pphone"></p>
+        </div>
+
+        <div class="section">
+          <h3>Skills</h3>
+          <p id="pskills"></p>
+        </div>
+
+        <div class="section">
+          <h3>About</h3>
+          <p id="pabout"></p>
+        </div>
+
+        <div class="section">
+          <h3>Hobbies</h3>
+          <p id="phobbies"></p>
+        </div>
+
+        <div class="section">
+          <h3>Education</h3>
+          <ul id="pedu"></ul>
+        </div>
+
+        <div class="section">
+          <h3>Experience</h3>
+          <ul id="pexp"></ul>
+        </div>
+      </div>
+    </div>
+
+    <div style="text-align: center">
+      <button onclick="download()">Download Resume</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
